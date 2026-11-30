@@ -97,7 +97,7 @@ HTML_PAGE = """
 
 <div class="w3-grid w3-center w3-margin-top w3-padding" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
   <div>
-    <div class="w3-card w3-container" style="min-height:250px">
+    <div class="w3-card w3-container" style="min-height:195px">
       <h4>Player Controls</h4><br>
       <i class="fa fa-desktop w3-margin-bottom w3-text-theme" style="font-size:60px"></i><br>
       <a class="w3-button w3-tiny w3-theme w3-hover-light-grey w3-round" onclick="control('prev')">⏪PREV</a>
@@ -107,7 +107,7 @@ HTML_PAGE = """
   </div>
 
   <div>
-    <div class="w3-card w3-container" style="min-height:250px">
+    <div class="w3-card w3-container" style="min-height:195px">
       <h4>Volume Controls</h4><br>
       <i class="fa fa-volume-up w3-margin-bottom w3-text-theme" style="font-size:60px"></i><br>
       <a class="w3-button w3-tiny w3-theme w3-hover-dark-gray w3-round" onclick="control('vol_down')">🔉 Volume -10</a>
@@ -128,7 +128,7 @@ HTML_PAGE = """
   <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
   <div style="position:relative;bottom:55px;" class="w3-tooltip w3-right">
     <span class="w3-text w3-theme-light w3-padding">Go To Top</span>   
-    <a class="w3-text-white" href="#myHeader"><span class="w3-xlarge">
+    <a class="w3-text-white" href="#myHeader"><span class="w3-large">
     <i class="fa fa-chevron-circle-up"></i></span></a>
   </div>
 </footer>
