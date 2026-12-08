@@ -13,4 +13,5 @@ mv radio.m3u /mnt/dietpi_userdata/Playlists/
 cp /etc/asound.conf /etc/oldasound.conf
 mv /Configs/asound.conf /etc/asound.conf
 mv /Configs/phatbeat_vudotservice /etc/systemd/system/phatbeat_vu.service
+mv /Configs/flask_web.service /etc/systemd/system/flask_web.service
 done
