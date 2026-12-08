@@ -1,3 +1,5 @@
+# Insert below at bottom of config.txt.  Do Not replace entire contents!
+# Check for contradictions of dtoverlays or duplicates
 dtparam=audio=off
 dtparam=i2s=on
 dtoverlay=hifiberry-dac
