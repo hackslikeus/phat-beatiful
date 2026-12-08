@@ -1,14 +1,15 @@
 #save in /etc/systemd/system folder
 [Unit]
 Description=Pimoroni pHAT BEAT LED VU Meter
-After=sound.target network.target mpd.service
+After=sound.target network.target
 
 [Service]
 Type=simple
 User=pi
+Nice=10
 WorkingDirectory=/home/pi/phat-beatiful
 Environment="LG_WD=/tmp"
-ExecStart=/home/pi/my_venv/bin/python3 /home/pi/phat-beatiful/phatbeat_vu.py
+ExecStart=/home/pi/gktest/bin/python3 /home/pi/phat-beatiful/phatbeat_vu.py
 Restart=always
 RestartSec=3
 
