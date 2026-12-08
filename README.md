@@ -2,7 +2,7 @@
 Don't let the name fool you - a last ditch effort using python code to make use of an approaching obsolescence Pimoroni Phatbeat, ~~ignoring the led's completely and~~ pyjacking the buttons to 
 navigate an existing playlist consisting of 6 internet radio stations before everything ends in the trash. <br>
 <img src="https://github.com/user-attachments/assets/211ef098-4934-4af7-b4a4-a250ce8acfed" width="30%"> <br>
-For Best Results - use **DietPi OS** to avoid long bootups and resource conflicts.  Pi OS is ok for minimal barebones barebuttons.py though. YMMV. <br>
+For Best Results - use **DietPi OS** to avoid long bootups and resource conflicts.  Pi OS is ok for barebuttons.py though. YMMV. <br>
 **Pre-requisites:** <br> Install Dietpi OS or Raspbian lite OS, MPD(installs Alsa), MPC, with a working mpd.conf, GPIO libraries, Python and Utilities, <br> Install Cava for LED functionality. <br>
 Optional and completely unnecessary:  RPIMonitor, Squeezelite and an MPD Client. <br>
 If using the web interface, a webserver such as nginx or lightppd is required. <br> To use Flask web page, you need to install Flask via Pip in a virtual environment, along with Tornado, Sqlalchemy and gpizero. <br> 
