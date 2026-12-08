@@ -1,1 +1,15 @@
-paste her
+audio_output {
+    type            "alsa"
+    name            "pHAT BEAT DAC"
+    device          "default"
+    mixer_type      "hardware"
+    mixer_device    "default"
+    mixer_control   "PCM"
+}
+
+audio_output {
+    type            "fifo"
+    name            "cava_feed"
+    path            "/tmp/mpd.fifo"
+    format          "44100:16:2"
+}
