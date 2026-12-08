@@ -1,0 +1,3 @@
+dtparam=audio=off
+dtparam=i2s=on
+dtoverlay=hifiberry-dac
