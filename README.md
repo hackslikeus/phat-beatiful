@@ -12,4 +12,4 @@ A bash script will store demo_iframe and index.html in /var/www (dietpi) <br>
 - Purely optional, but the combination of demo_iframe and index.html will demo extra configuration possibilities - . <br>
 **Note: ** Some early PhatBeats have extra small buttons, so the web page option will assist those without dainty attributes. <br>
 If  you don't have a Pimoroni PhatBeat board, ignore the barebuttons1a.py - but feel free to use the flask_web.py for your chuckles. <br>
-**-OR-BETTER-YET-** if you have 6 buttons lying around just waiting to be used...go have at it.<br>
+**-OR-BETTER-YET-** if you have 6 buttons lying around just waiting to be used...go have at it.<br> OK, I caved.  LED functionality a work in progress
