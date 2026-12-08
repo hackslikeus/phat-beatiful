@@ -51,37 +51,45 @@ def main():
 
     try:
         fd = os.open(FIFO_PATH, os.O_RDONLY | os.O_NONBLOCK)
+last_audio_time = time.time()
+        last_levels = (-1, -1)
+
         while True:
             try:
                 chunk = os.read(fd, 1024)
             except BlockingIOError:
-                time.sleep(0.01)
+                if time.time() - last_audio_time > 0.3 and last_levels != (0, 0):
+                    show_leds([(0, 0, 0)] * NUM_LEDS)
+                    last_levels = (0, 0)
+                time.sleep(0.03)
                 continue
 
             if len(chunk) < 2:
-                time.sleep(0.01)
+                time.sleep(0.03)
                 continue
 
-            # Grab only the newest Left/Right sample
-            left_byte = chunk[-2]
-            right_byte = chunk[-1]
+            last_audio_time = time.time()
+
+            left_byte = chunk[-2] if chunk[-2] > NOISE_GATE else 0
+            right_byte = chunk[-1] if chunk[-1] > NOISE_GATE else 0
 
             left_level = int((left_byte / 255.0) * 8)
             right_level = int((right_byte / 255.0) * 8)
 
-            pixels = [(0, 0, 0)] * NUM_LEDS
+            # Only push SPI data to LEDs if bar levels actually changed
+            if (left_level, right_level) != last_levels:
+                pixels = [(0, 0, 0)] * NUM_LEDS
 
-            # Channel 0 (LEDs 0-7)
-            for i in range(left_level):
-                pixels[i] = get_vu_color(i)
+                for i in range(left_level):
+                    pixels[i] = RAINBOW_COLORS[i]
 
-            # Channel 1 (LEDs 8-15 - reversed so both bars grow from the same side)
-            for i in range(right_level):
-                pixels[15 - i] = get_vu_color(i)
+                for i in range(right_level):
+                    pixels[15 - i] = RAINBOW_COLORS[i]
 
-            show_leds(pixels, brightness=4)
-            time.sleep(0.025)
+                show_leds(pixels)
+                last_levels = (left_level, right_level)
 
+            time.sleep(0.04)  # 25 FPS cap
     except KeyboardInterrupt:
         pass
     finally:
