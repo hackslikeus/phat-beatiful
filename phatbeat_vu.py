@@ -1,6 +1,7 @@
 import os
 os.environ.setdefault("LG_WD", "/tmp")
 
+import fcntl
 import subprocess
 import time
 import lgpio
@@ -9,8 +10,26 @@ import lgpio
 DATA_PIN = 23
 CLOCK_PIN = 24
 NUM_LEDS = 16
+MPD_FIFO = "/tmp/mpd.fifo"
 FIFO_PATH = "/tmp/cava_vu.fifo"
 CAVA_CONF = os.path.expanduser("~/.config/cava/phatbeat.conf")
+F_SETPIPE_SZ = 1031
+
+# Tuning Settings
+BRIGHTNESS = 4       # 1 to 31
+NOISE_GATE = 20      # 0 to 255 (raise if bottom LEDs flicker during silence)
+
+# Classic 8-Step VU Meter Colors (Bottom -> Top of each 8-LED bar)
+VU_COLORS = [
+    (0, 255, 0),     # 0: Green
+    (0, 255, 0),     # 1: Green
+    (0, 255, 0),     # 2: Green
+    (0, 255, 0),     # 3: Green
+    (255, 180, 0),   # 4: Yellow/Amber
+    (255, 180, 0),   # 5: Yellow/Amber
+    (255, 0, 0),     # 6: Red
+    (255, 0, 0),     # 7: Red
+]
 
 h = lgpio.gpiochip_open(0)
 lgpio.gpio_claim_output(h, DATA_PIN)
@@ -22,7 +41,7 @@ def write_byte(byte):
         lgpio.gpio_write(h, CLOCK_PIN, 1)
         lgpio.gpio_write(h, CLOCK_PIN, 0)
 
-def show_leds(pixels, brightness=4):
+def show_leds(pixels, brightness=BRIGHTNESS):
     for _ in range(4):
         write_byte(0x00)
     header = 0xE0 | (brightness & 0x1F)
@@ -34,24 +53,29 @@ def show_leds(pixels, brightness=4):
     for _ in range(4):
         write_byte(0xFF)
 
-def get_vu_color(index):
-    if index < 4:
-        return (0, 255, 0)      # Green
-    elif index < 6:
-        return (255, 180, 0)    # Yellow/Amber
-    else:
-        return (255, 0, 0)      # Red
+def shrink_pipe(path, size=4096):
+    if os.path.exists(path):
+        try:
+            tmp_fd = os.open(path, os.O_RDONLY | os.O_NONBLOCK)
+            fcntl.fcntl(tmp_fd, F_SETPIPE_SZ, size)
+            os.close(tmp_fd)
+        except OSError:
+            pass
 
 def main():
     if not os.path.exists(FIFO_PATH):
         os.mkfifo(FIFO_PATH)
+
+    shrink_pipe(MPD_FIFO, 4096)
+    shrink_pipe(FIFO_PATH, 4096)
 
     cava_proc = subprocess.Popen(["cava", "-p", CAVA_CONF])
     fd = None
 
     try:
         fd = os.open(FIFO_PATH, os.O_RDONLY | os.O_NONBLOCK)
-last_audio_time = time.time()
+        fcntl.fcntl(fd, F_SETPIPE_SZ, 4096)
+        last_audio_time = time.time()
         last_levels = (-1, -1)
 
         while True:
@@ -81,15 +105,16 @@ last_audio_time = time.time()
                 pixels = [(0, 0, 0)] * NUM_LEDS
 
                 for i in range(left_level):
-                    pixels[i] = RAINBOW_COLORS[i]
+                    pixels[i] = VU_COLORS[i]
 
                 for i in range(right_level):
-                    pixels[15 - i] = RAINBOW_COLORS[i]
+                    pixels[15 - i] = VU_COLORS[i]
 
                 show_leds(pixels)
                 last_levels = (left_level, right_level)
 
             time.sleep(0.04)  # 25 FPS cap
+
     except KeyboardInterrupt:
         pass
     finally:
