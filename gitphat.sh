@@ -9,7 +9,7 @@ mv demo_iframe.html /var/www/demo_iframe.html
 mv phatbeat/extras/rpimonitor/data.conf /etc/rpimonitor
 mv phatbeat/extras/rpimonitor/*.conf /etc/rpimonitor/template
 mv phatbeat/extras/rpimonitor/*.png /usr/share/rpimonitor/web/img/
-mv radio.m3u /mnt/dietpi_userdata/Music/
+mv radio.m3u /mnt/dietpi_userdata/Playlists/
 cp /etc/asound.conf /etc/oldasound.conf
 mv use_asound.conf /etc/asound.conf
 done
