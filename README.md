@@ -1,5 +1,5 @@
 # phat-beatiful
-Don't let the name fool you - a last ditch effort using python code to make use of an approaching obsolenscense Pimoroni Phatbeat,<br> ~~ignoring the led's completely and~~ pyjacking the buttons to 
+Don't let the name fool you - a last ditch effort using python code to make use of an approaching obsolescence Pimoroni Phatbeat, ~~ignoring the led's completely and~~ pyjacking the buttons to 
 navigate an existing playlist consisting of 6 internet radio stations before everything ends in the trash. <br>
 <img src="https://github.com/user-attachments/assets/211ef098-4934-4af7-b4a4-a250ce8acfed" width="30%"> <br>
 For Best Results - use **DietPi OS** to avoid long bootups and resource conflicts.  Pi OS is ok for minimal barebones barebuttons.py though. YMMV. <br>
