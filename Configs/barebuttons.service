@@ -1,0 +1,15 @@
+[Unit]
+Description=pHAT BEAsT MPD Radio Button Listener
+After=network.target mpd.service
+Requires=mpd.service
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/gktest
+ExecStart=/home/pi/gktest/bin/python3 /home/pi/phatbeat/barebuttons1a.py &
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
