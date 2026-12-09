@@ -1,6 +1,5 @@
 # phat-beatiful
-Don't let the name fool you - a last ditch effort using python code to make use of an approaching obsolescence Pimoroni Phatbeat, ~~ignoring the led's completely and~~ pyjacking the buttons to 
-navigate an existing playlist consisting of 6 internet radio stations before everything ends in the trash. <br>
+"Discontinued Item." "No longer stocked." "Retired Item." Save you **PhatBeat** and prevent banishment to the island of unwanted toys... NOW! <br> If you have upgraded your Pi since Buster, and no longer see any love in the form of LED illumination emitting from the defunct libraries of your pre-covid PhatBeat, Note the reference to Toy Story: You have a friend indeed. And it is Phat-beatiful. <br> 3 python scripts, 1 for button presses, 1 for the LED's and a third acting as a web page equivalent to the button actions will breathe new life into your aging PhatBeat while sending musical joy through your ears. <br>
 <img src="https://github.com/user-attachments/assets/211ef098-4934-4af7-b4a4-a250ce8acfed" width="30%"> <br>
 For Best Results - use **DietPi OS** to avoid long bootups and resource conflicts.  Pi OS is ok for barebuttons.py though. YMMV. <br>
 **Pre-requisites:** <br> Install Dietpi OS or Raspbian lite OS, MPD(installs Alsa), MPC, with a working mpd.conf, GPIO libraries, Python and Utilities, <br> Install Cava for LED functionality. <br>
