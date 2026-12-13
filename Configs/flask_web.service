@@ -8,7 +8,7 @@ Group=
 WorkingDirectory=/home/pi/phatbeat
 Environment="PYTHONUNBUFFERED=1"
 # If using a virtual environment, point ExecStart to the venv python binary:
-ExecStart=/home/pi/gktest/bin/python3 /home/pi/phatbeat/flask_web.py &
+ExecStart=/home/pi/my_venv/bin/python3 /home/pi/phatbeat/flask_web.py &
 Restart=always
 RestartSec=5
 
