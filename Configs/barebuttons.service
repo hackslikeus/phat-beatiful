@@ -6,8 +6,8 @@ Requires=mpd.service
 [Service]
 Type=simple
 User=pi
-WorkingDirectory=/home/pi/gktest
-ExecStart=/home/pi/gktest/bin/python3 /home/pi/phatbeat/barebuttons1a.py &
+WorkingDirectory=/home/pi/dir_name
+ExecStart=/home/pi/my_venv/bin/python3 /home/pi/phatbeat/barebuttons1a.py &
 Restart=on-failure
 RestartSec=5
 
