@@ -4,7 +4,7 @@ audio_output {
     device          "default"
     mixer_type      "hardware"
     mixer_device    "default"
-    mixer_control   "PCM"
+    mixer_control   "SoftMaster"
 }
 
 audio_output {
