@@ -14,4 +14,5 @@ A bash script (work in progress) will store index.html and extra goodies in /var
 - Finally **phatbeat_vu.py** will brighten your day, casting brilliance over your audio world, albeit a few beats off. <br>
 **Note: ** Some early PhatBeats have extra small buttons, so the web page option will assist those without dainty attributes. <br>
 If  you don't have a **Pimoroni Phat Beat** board, too bad cuz they're discontinued and stuff - ignore the barebuttons1a.py and phatbeat_vu.py - but feel free to use the flask_web.py for your chuckles. <br> 
-**-OR-BETTER-YET-** if you have 6 buttons and a strand of led's lying around just waiting to be used...go have at it.<br> My apologies for **excessive bolding** but this 💩 isn't easy.  To Insanity and beyond.
+**-OR-BETTER-YET-** if you have 6 buttons and a strand of led's lying around just waiting to be used...go have at it.<br> My apologies for **excessive bolding** but this 💩 isn't easy.  To Insanity and beyond... <br>
+<img src="https://github.com/hackslikeus/phat-beatiful/issues/3#issuecomment-7848150973" width="25%"> 
