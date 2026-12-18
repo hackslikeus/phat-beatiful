@@ -1,6 +1,6 @@
 # phat-beatiful
 "Discontinued Item." "No longer stocked." "Retired Item." **Save the Phat Beat!** and prevent banishment to the island of unwanted toys...NOW! <br> If you have upgraded your Pi since Buster, and no longer see any love emitting from the LED's and their defunct libraries of your pre-covid Phat Beat, Please note the intentional pun-reference to Toy Story: **You have a friend indeed.** (And it is Phat-beatiful!) <br> 3 python scripts: 1 for button presses, 1 for the LED's and third script building a slick web page that will breathe new life into your aging, decrepid, ignored, shelved and lonely Phat Beat - all while sending musical joy through your ears. <br>
-<p align="center"> <img src="https://github.com/user-attachments/assets/211ef098-4934-4af7-b4a4-a250ce8acfed"  width="30%"></p> <br>
+ <img src= "https://github.com/user-attachments/assets/211ef098-4934-4af7-b4a4-a250ce8acfed" align="center" width="30%"> <br>
 For Best Results - use a fresh install of latest **DietPi OS** to avoid long bootups and resource conflicts.  Do not attempt to curl anything from Pimoroni. Pi OS is ok for barebuttons.py. YMMV. <br>
 **Pre-requisites:** <br> Install Dietpi OS or Raspbian lite OS, MPD(installs Alsa), MPC, with a working mpd.conf, GPIO libraries, Python and Utilities, <br> Install **Cava for LED functionality**. <br>
 Optional and completely unnecessary:  RPIMonitor, Squeezelite and an MPD Client. <br>
