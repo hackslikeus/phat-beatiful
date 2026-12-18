@@ -20,7 +20,7 @@ HTML_PAGE = """
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>PhatBeast</title>
+<title>PhatBeatiful</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
@@ -155,7 +155,7 @@ HTML_PAGE = """
     transition: background-color 0.2s;
   }
   .dot.active {
-    background-color: #e0e0e0;
+    background-color: #0dcaf0;
   }
   .now-playing-box {
     margin: auto;
@@ -268,7 +268,7 @@ HTML_PAGE = """
 <!-- Top Bar -->
 <div class="w3-bar w3-theme-d4 w3-padding-small" style="border-bottom:1px solid #262626;">
   <button onclick="w3_open()" class="w3-bar-item w3-button w3-large w3-hover-dark-grey"><i class="fa fa-bars"></i></button>
-  <span class="w3-bar-item" style="font-family:'Bungee Shade',cursive;font-size:1.35rem;letter-spacing:1px;">PHATBEAsT</span>
+  <span class="w3-bar-item w3-animate-right" style="font-family:'Bungee Shade',cursive;font-size:1.35rem;letter-spacing:1px;">PHATBEAsT</span>
 </div>
 
 <!-- Maximized Jumbotron Carousel -->
@@ -295,7 +295,7 @@ HTML_PAGE = """
         <div class="noir-card">
           <h4>2. Pick a Station or Track</h4>
           <select id="itemBox" class="noir-select" size="8"></select>
-          <button class="w3-button w3-block w3-light-grey w3-hover-white w3-round-large w3-margin-top" onclick="playSelection()" style="font-weight:700;letter-spacing:0.5px;padding:10px 16px;">
+          <button class="w3-button w3-block w3-info w3-hover-cyan w3-round-large w3-margin-top" onclick="playSelection()" style="font-weight:700;letter-spacing:0.5px;padding:10px 16px;">
             &#9654; PLAY SELECTION
           </button>
         </div>
@@ -314,7 +314,7 @@ HTML_PAGE = """
           </div>
           <div>
             <button class="w3-button w3-medium w3-dark-grey w3-hover-light-grey w3-round" onclick="control('prev')">&#9194; PREV</button>
-            <button class="w3-button w3-medium w3-light-grey w3-hover-white w3-round" onclick="control('toggle')" style="font-weight:700;">PLAY &#9199; PAUSE</button>
+            <button class="w3-button w3-medium w3-info w3-hover-cyan w3-round" onclick="control('toggle')" style="font-weight:700;">PLAY &#9199; PAUSE</button>
             <button class="w3-button w3-medium w3-dark-grey w3-hover-light-grey w3-round" onclick="control('next')">&#9193; NEXT</button>
           </div>
         </div>
