@@ -16,4 +16,13 @@ A bash script (work in progress) will store index.html and extra goodies in /var
 If  you don't have a **Pimoroni Phat Beat** board, too bad cuz they're discontinued and stuff - ignore the barebuttons1a.py and phatbeat_vu.py - but feel free to use the flask_web.py for your chuckles. <br> 
 **-OR-BETTER-YET-** if you have 6 buttons and a strand of led's lying around just waiting to be used...go have at it.<br> My apologies for **excessive bolding** but this 💩 isn't easy. <br>  
 <div align="center"> To Insanity and beyond... <br>
+<img width="539" height="345" alt="image" src="https://github.com/user-attachments/assets/21647831-c3fc-49d6-9a5a-34f7253bc5cd" /> <br>
+<img width="535" height="340" alt="image" src="https://github.com/user-attachments/assets/f5e2074b-5803-4c04-b9a8-9db33662455c" /> <br>
+<img width="541" height="351" alt="image" src="https://github.com/user-attachments/assets/0a9d810f-5653-41e5-b387-1e66d919e931" /> <br>
+------Extras------- <br>
+<img alt="rpi monitor menu option" src="https://github.com/user-attachments/assets/323898f7-79a2-4773-a4e3-63967388c0f6" width="30%" /> 
+<img alt="squeezelite option" src="https://github.com/user-attachments/assets/ff743a27-b568-4e78-8064-1403a8a1ad2d" width="30%" /> <br>
+
+
+
 
