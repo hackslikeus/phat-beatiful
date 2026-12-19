@@ -16,16 +16,4 @@ A bash script (work in progress) will store index.html and extra goodies in /var
 If  you don't have a **Pimoroni Phat Beat** board, too bad cuz they're discontinued and stuff - ignore the barebuttons1a.py and phatbeat_vu.py - but feel free to use the flask_web.py for your chuckles. <br> 
 **-OR-BETTER-YET-** if you have 6 buttons and a strand of led's lying around just waiting to be used...go have at it.<br> My apologies for **excessive bolding** but this 💩 isn't easy. <br>  
 <div align="center"> To Insanity and beyond... <br>
-<img width="548" height="392" alt="image" src="https://github.com/user-attachments/assets/0edfa40e-22ec-4d02-9e9e-c0f0afe14832" />
- <br>
-<img width="486" height="221" alt="image" src="https://github.com/user-attachments/assets/c4629408-4365-4b79-9f2f-4a7995975390" />
- <br>
- <img width="538" height="386" alt="image" src="https://github.com/user-attachments/assets/c7cfee72-7621-4c21-a358-35f970d88ae7" />
- <br>
----EXTRAS---  <br>
-<img width="538" height="376" alt="image" src="https://github.com/user-attachments/assets/016e4cdb-4d06-4cb6-9425-62d770884ad8" />
-<br>
-<img width="526" height="359" alt="image" src="https://github.com/user-attachments/assets/4230f92a-ef38-4186-9919-371c25a4596f" />
-<br>
-<img width="544" height="350" alt="image" src="https://github.com/user-attachments/assets/8040b601-9bb6-4264-91ad-62c572647339" />
-</div> 
+
