@@ -16,9 +16,9 @@ A bash script (work in progress) will store index.html and extra goodies in /var
 If  you don't have a **Pimoroni Phat Beat** board, too bad cuz they're discontinued and stuff - ignore the barebuttons1a.py and phatbeat_vu.py - but feel free to use the flask_web.py for your chuckles. <br> 
 **-OR-BETTER-YET-** if you have 6 buttons and a strand of led's lying around just waiting to be used...go have at it.<br> My apologies for **excessive bolding** but this 💩 isn't easy. <br>  
 <div align="center"> To Insanity and beyond... <br>
-<img width="548" height="784" alt="image" src="https://github.com/user-attachments/assets/7d4962c8-99d0-487e-ac58-fb0f2186bd4e" />
+<img width="548" height="392" alt="image" src="https://github.com/user-attachments/assets/0edfa40e-22ec-4d02-9e9e-c0f0afe14832" />
  <br>
-<img width="486" height="111" alt="image" src="https://github.com/user-attachments/assets/ff4633ec-221a-4e84-ac2d-085f0f4f0fc1" />
+<img width="486" height="221" alt="image" src="https://github.com/user-attachments/assets/c4629408-4365-4b79-9f2f-4a7995975390" />
  <br>
  <img width="538" height="386" alt="image" src="https://github.com/user-attachments/assets/c7cfee72-7621-4c21-a358-35f970d88ae7" />
  <br>
