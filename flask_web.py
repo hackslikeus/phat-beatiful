@@ -749,6 +749,22 @@ def fetch_station_logo(station_name):
         station_logo_cache[cache_key] = logo_url
     return logo_url
 
+def get_network_info():
+  """Return the Pi's hostname and primary LAN IP address."""
+  hostname = socket.gethostname()
+  ip_address = "Unavailable"
+  try:
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+      s.connect(("8.8.8.8", 80))
+      ip_address = s.getsockname()[0]
+  except Exception:
+    try:
+      out = subprocess.check_output(["hostname", "-I"], text=True).strip()
+      if out:
+        ip_address = out.split()[0]
+    except Exception:
+      pass
+  return hostname, ip_address
 
 @app.route("/")
 def index():
