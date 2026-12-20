@@ -274,7 +274,7 @@ HTML_PAGE = """
 <!-- Top Bar -->
 <div class="w3-bar w3-theme-d4 w3-padding-small" style="border-bottom:1px solid #262626;">
   <button onclick="w3_open()" class="w3-bar-item w3-button w3-large w3-hover-dark-grey"><i class="fa fa-bars"></i></button>
-  <span class="w3-bar-item" style="font-family:'Bungee Shade',cursive;font-size:1.35rem;letter-spacing:1px;">PHATBEAsT</span>
+  <span class="w3-bar-item" style="font-family:'Bungee Shade',cursive;font-size:1.35rem;letter-spacing:1px;">PHATBEATIFUL</span>
 </div>
 
 <!-- Maximized Jumbotron Carousel -->
