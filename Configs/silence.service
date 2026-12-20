@@ -1,0 +1,9 @@
+[Unit]
+Description=Keep I2S clock active to prevent speaker pops
+
+[Service]
+ExecStart=/usr/bin/aplay -q -D softvol -t raw -f S16_LE -r 44100 -c 2 /dev/zero
+Restart=always
+
+[Install]
+WantedBy=multi-user.target   
