@@ -2,9 +2,9 @@ audio_output {
     type            "alsa"
     name            "pHAT BEAT DAC"
     device          "default"
-    mixer_type      "hardware"
-    mixer_device    "default"
-    mixer_control   "SoftMaster"
+    mixer_type      "software"
+#    mixer_device    "default"
+#    mixer_control   "SoftMaster"
 }
 
 audio_output {
