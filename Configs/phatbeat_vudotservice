@@ -7,9 +7,9 @@ After=sound.target network.target
 Type=simple
 User=pi
 Nice=10
-WorkingDirectory=/home/pi/phat-beatiful
+WorkingDirectory=/home/pi/phatbeat
 Environment="LG_WD=/tmp"
-ExecStart=/home/pi/my_venv/bin/python3 /home/pi/phat-beatiful/phatbeat_vu.py
+ExecStart=/home/pi/my_venv/bin/python3 /home/pi/phatbeat/phatbeat_vu.py
 Restart=always
 RestartSec=3
 
